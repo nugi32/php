@@ -9,7 +9,7 @@
 <body class="bg-primary-subtle">
     <div class="mainWrapper d-flex justify-content-center align-items-center vh-100">
         <div class="card border-0 shadow-lg">
-            <div class="card-body p4">
+            <div class="card-body p-4">
                 <h3>Add New Data</h3>
                 <form action="proccess.php" method="POST">
 
@@ -33,7 +33,10 @@
                         <label>Data4</label>
                     </div>
 
+                    <div class="d-flex gap-2">
                     <button class="btn btn-primary w-100" type="submit" name="save">Submit</button>
+                    <a href="/projects/crudBasic/table1/index.php" class="btn btn-danger w-10">Cancel</a>
+                    </div>
 
                 </form>
             </div>

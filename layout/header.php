@@ -10,9 +10,10 @@
     <header class="header bg-dark text-white p-3 mb-4 d-flex justify-content-between align-items-center">
         <h1>Header</h1>
         <div class="link">
-        <a href="index.php" class="btn btn-primary">Home</a>
-        <a href="about.php" class="btn btn-secondary">About</a>
-        <a href="contact.php" class="btn btn-success">Contact</a>
+        <a href="/projects/crudBasic/index.php" class="btn btn-primary">Home</a>
+        <a href="/projects/crudBasic/table1/index.php" class="btn btn-secondary">Table1</a>
+        <a href="/projects/crudBasic/table2/index.php" class="btn btn-success">Table2</a>
+        <a href="/projects/crudBasic/table3/index.php" class="btn btn-success">Table3</a>
         </div>
     </header>
 </body>
